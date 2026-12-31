@@ -15,18 +15,12 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-### Github State
-[![MK567's github stats](https://github-readme-stats.vercel.app/api?username=licunzhi&show_icons=true&theme=merko)](https://github.com/licunzhi)
+### GitHub Stats
+![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=licunzhi&theme=github_dark)
 
+### Featured Repositories
+- [DST](https://github.com/licunzhi/DST)
+- [dream_on_sakura_rain](https://github.com/licunzhi/dream_on_sakura_rain)
 
-<a target="_blank" href="https://github.com/licunzhi/DST">
-  <img align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=licunzhi&repo=DST&theme=dracula" />
-</a>
-
-<a target="_blank" href="https://github.com/licunzhi/dream_on_sakura_rain">
-  <img align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=licunzhi&repo=dream_on_sakura_rain&theme=dracula" />
-</a>
-
-  
 ### Most Used Languages
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=licunzhi&theme=github_dark)
