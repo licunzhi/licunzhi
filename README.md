@@ -20,6 +20,7 @@ Here are some ideas to get you started:
 
 ### Featured Repositories
 - [DST](https://github.com/licunzhi/DST)
+- [rag-agent](https://github.com/licunzhi/rag-agent) — 企业级生产验证的 Agent RAG 知识库项目
 - [dream_on_sakura_rain](https://github.com/licunzhi/dream_on_sakura_rain)
 
 ### Most Used Languages
